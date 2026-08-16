@@ -254,6 +254,50 @@ These are not executable subcommands; they document Git interfaces and conventio
 
 ---
 
+## External Commands
+
+Commands provided by installed Git extensions (may vary by environment).
+
+| Command | Description |
+| --- | --- |
+| `git lfs` | Git Large File Storage (when `git-lfs` is installed) |
+
+---
+
+## Concept Guides
+
+Read with `git help <guide>` (not executable subcommands).
+
+| Guide | Description |
+| --- | --- |
+| `core-tutorial` | A Git core tutorial for developers |
+| `credentials` | Providing usernames and passwords to Git |
+| `cvs-migration` | Git for CVS users |
+| `diffcore` | Tweaking diff output |
+| `everyday` | A useful minimum set of commands for Everyday Git |
+| `faq` | Frequently asked questions about using Git |
+| `glossary` | A Git Glossary |
+| `namespaces` | Git namespaces |
+| `remote-helpers` | Helper programs to interact with remote repositories |
+| `submodules` | Mounting one repository inside another |
+| `tutorial` | A tutorial introduction to Git |
+| `tutorial-2` | A tutorial introduction to Git: part two |
+| `workflows` | An overview of recommended workflows with Git |
+
+---
+
+## Notable synonyms / internal commands
+
+These usually do not appear in `git help -a`, but are useful to know:
+
+| Command | Note |
+| --- | --- |
+| `git stage` | Synonym for `git add` |
+| `git receive-pack` / `git upload-pack` | Server-side pack protocol helpers |
+| `git init-db` | Older synonym path related to `git init` |
+
+---
+
 ## Common Everyday Workflow (quick reference)
 
 ```bash
